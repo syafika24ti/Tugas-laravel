@@ -17,7 +17,7 @@ class PegawaiController extends Controller
         $data['tgl_harus_wisuda'] = $tgl_wisuda->translatedFormat('d F Y');
         $hari_ini = Carbon::now();
         $data['time_to_study_left'] = $hari_ini->diffInDays($tgl_wisuda);
-        $data['current_semester'] = 2;
+        $data['current_semester'] = 3;
         if ($data['current_semester'] < 3) {
             $data['semester_message'] = 'Masih Awal, Kejar TAK';
         } else {

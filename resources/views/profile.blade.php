@@ -87,7 +87,7 @@
             <p> {{ $my_age }} </p>
             <p> hobi:</p>
             @foreach ($hobbies as $hobi)
-                <li>{{ $hobi }}</li>
+                <p>{{ $hobi }}</p>
             @endforeach
             <p> {{ $tgl_harus_wisuda }} </p>
             <p> {{ $time_to_study_left }} </p>
